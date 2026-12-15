@@ -1,0 +1,22 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Generated installer output and embedded payload
+/dist/
+/Installer/DropHoldPayload.zip
+
+# Compiled or debug artifacts (release executables belong in GitHub Releases)
+*.exe
+*.dll
+*.pdb
+*.msi
+*.zip
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
