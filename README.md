@@ -85,17 +85,6 @@ The installer defaults to `%LOCALAPPDATA%\Programs\DropHold`. The application st
 └── build-installer.ps1
 ```
 
-Generated build output, embedded app payloads, and executable files are excluded from source control. Release installers should be attached as assets to a GitHub Release rather than committed to the source repository.
-
-## Notes
-
-The project currently uses a global low-level mouse hook and only reveals the shelf when Windows exposes a drag-image window. This avoids opening for ordinary click-and-drag movement; unusual apps that do not create a system drag image may not trigger auto-reveal.
-
-- The installer and app builds target `win-x64`. Other architectures are not configured.
-- The installer currently sets the installed display version to `1.0.0`. Update that value and the installer artwork/version text when preparing a future release.
-- Windows may display a security prompt for an unsigned executable. Sign release binaries with a trusted code-signing certificate if you have one.
-- No `LICENSE` file is included. Add a license before publishing if you want to grant others explicit rights to use, modify, or redistribute the code.
-
 ## Contributing
 
 Changes can be made directly in the WPF and C# source. Before publishing a release, build the installer on Windows and verify installation, startup options, tray controls, drag in/out, copy/cut behavior, and uninstallation on a Windows x64 machine.
